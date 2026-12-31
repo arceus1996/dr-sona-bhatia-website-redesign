@@ -1,0 +1,67 @@
+[
+ {
+  "viewport": "360x800",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "375x812",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "390x844",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "412x915",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "430x932",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "768x1024",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "1024x1366",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "1280x800",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "1440x900",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "1536x864",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "1920x1080",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "2560x1440",
+  "routes": 14,
+  "problems": []
+ },
+ {
+  "viewport": "844x390",
+  "routes": 14,
+  "problems": []
+ }
+]

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.log
+*.pem
+*.key
+qa/
+.taste-skill/
+capture.html
+capture.tsx
